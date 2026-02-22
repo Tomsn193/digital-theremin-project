@@ -1,0 +1,64 @@
+================================================================
+  AD-HTC FUEL-ENHANCED GAS CYCLE — PROCESS FLOW ANALYSIS
+  Generated: 2026-02-20 22:54
+================================================================
+
+── INPUT PARAMETERS ──────────────────────────────────────────
+  Compressor inlet temperature    T1  = 300.00  K
+  Compressor inlet pressure       P1  = 101.325 kPa
+  Pressure ratio                  r_p = 10.00
+  Turbine inlet temperature       T3  = 1400.00  K
+  Compressor isentropic eff.      η_c = 0.850
+  Turbine isentropic eff.         η_t = 0.880
+  Combustion efficiency           η_b = 0.980
+  Fuel LHV                        LHV = 43000 kJ/kg
+  Fuel enhancement factor         AD  = 1.000
+
+  Boiler temperature  T_boil = 473.15 K  (200.0 °C)
+  Boiler pressure     P_boil = 1555.00 kPa
+  Condenser temp      T_cond = 313.15 K  (40.0 °C)
+  Condenser pressure  P_cond = 7.384 kPa
+  Steam mass flow     ṁ      = 1.000 kg/s
+
+── GAS CYCLE STATE POINTS ────────────────────────────────────
+  Label                      T [K]    P [kPa]    h [kJ/kg]    s [kJ/kg·K]   v [m³/kg]
+  ------------------------------------------------------------------------------
+  1 (Comp. Inlet)           300.00    101.325       301.50        0.00000     0.84974
+  2 (Comp. Exit)            628.26   1013.250       631.40        0.08202     0.17795
+  3 (Turbine Inlet)        1400.00   1013.250      1407.00        0.88731     0.39655
+  4 (Turbine Exit)          806.32    101.325       810.35        0.99364     2.28388
+
+── GAS CYCLE PERFORMANCE ─────────────────────────────────────
+  Compressor work       w_c    =    329.900  kJ/kg
+  Turbine work          w_t    =    596.648  kJ/kg
+  Net work output       w_net  =    266.748  kJ/kg
+  Heat input            q_in   =    791.429  kJ/kg
+  Heat rejected         q_out  =    508.852  kJ/kg
+  Thermal efficiency    η_th   =      33.70  %
+  Back-work ratio       BWR    =      55.29  %
+  Fuel-air ratio        f      =    0.01841
+
+── HTC STEAM CYCLE STATE POINTS ──────────────────────────────
+  Label                      T [K]    P [kPa]    h [kJ/kg]    s [kJ/kg·K]      x
+  -------------------------------------------------------------------------
+  A (Cond. Exit)            300.19      7.384       113.17        0.39508  0.000
+  B (Pump Exit)             300.65   1555.000       115.11        0.39508   s/h 
+  C (Boiler Exit)           473.15   1555.000      2775.44        6.61007   s/h 
+  D (Turb. Exit)            300.19      7.384      2098.32        7.00813  0.804
+
+── HTC STEAM CYCLE PERFORMANCE ───────────────────────────────
+  Pump work             w_pump  =     1.9345  kJ/kg
+  Steam turbine work    w_turb  =   677.1204  kJ/kg
+  Net steam work        Ẇ_net   =   675.1859  kW
+  Boiler heat input     Q̇_boil  =  2660.3310  kW
+  Condenser heat rej.   Q̇_cond  =  1985.1451  kW
+  Steam cycle eff.      η_steam =      25.38  %
+
+── COMBINED CYCLE SUMMARY ────────────────────────────────────
+  Total heat input      Q̇_total =   3451.760  kJ (per kg gas)
+  Total net work        Ẇ_total =    941.934  kJ (per kg gas)
+  Combined efficiency   η_comb  =      27.29  %
+
+================================================================
+  END OF REPORT
+================================================================
